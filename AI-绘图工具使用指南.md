@@ -2,6 +2,12 @@
 
 > 面向 OpenCode、Claude Code、Codex 等 AI Coding Agent 的工程架构、流程、时序和数据流绘图工具。
 
+| 工具 | 访问地址 |
+|---|---|
+| Draw.io 在线版 | https://app.diagrams.net/ |
+| Draw.io 官网 | https://www.drawio.com/ |
+| Draw.io GitHub | https://github.com/jgraph/drawio |
+
 ---
 
 ## 1. 工具总览
